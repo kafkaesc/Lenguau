@@ -62,7 +62,7 @@ export function useVocabBox(categoryTitle, roundSize) {
 			__setRoundSize(roundSize);
 
 			async function myFetch() {
-				await fetch(`${apiBase}vocab/${categoryTitle}`)
+				await fetch(`${apiBase}vocab/${encodeURIComponent(categoryTitle)}`)
 					.then((res) => res.json())
 					.then((data) => {
 						__setVocabBox(shuffle([...data.vocabList]));
