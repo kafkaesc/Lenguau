@@ -42,7 +42,7 @@ export function useVocabBox(categoryTitle, roundSize) {
 	 * @returns true if a round exists for the argument, otherwise false
 	 */
 	function hasRound(round) {
-		return !((round - 1) * __roundSize >= __vocabBox.length);
+		return (round - 1) * __roundSize < __vocabBox.length;
 	}
 
 	/**
