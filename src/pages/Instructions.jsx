@@ -33,25 +33,25 @@ export default function Instructions() {
 	);
 	const es = (
 		<div className="mt-2">
-			<H2>Combinar los Dúos</H2>
+			<H2>Emparejar en columnas</H2>
 			<P>
-				El ejercicio Combinar los Dúos presenta dos columnas de vocabulario:
-				inglés a la izquierda y español a la derecha. Puedes combinar los pares
-				haciendo clic en los botones localizados en las columnas derechas e
-				izquierdas. Cuando todos los pares en la pantalla se haya combinado,
-				otra ronda se cargará. Después que haya combinado todos los artículos en
-				la colección de vocabulario el juego acabará.
+				El ejercicio Emparejar en columnas presenta dos columnas de vocabulario:
+				inglés a la izquierda y español a la derecha. Puedes emparejar las
+				palabras haciendo clic en los botones de las columnas izquierda y
+				derecha. Cuando todos los pares de la pantalla estén emparejados, se
+				cargará otra ronda. Después de que hayas emparejado todas las palabras
+				de la categoría, el juego acabará.
 			</P>
-			<H2>Combinar en la Cuadrícula</H2>
+			<H2>Emparejar en la cuadrícula</H2>
 			<P>
-				El ejercicio Combinar en la Cuadrícula presenta una cuadrícula de
+				El ejercicio Emparejar en la cuadrícula presenta una cuadrícula de
 				botones&mdash;4x3 (computadora de escritorio) y 3x4 (móvil). La mitad de
 				los botones serán palabras en español, y la otra mitad serán las
 				palabras que hacen par en inglés. Puedes hacer clic en dos botones a la
-				vez para crear un par. Cuando los 12 botones se hayan combinado
-				correctamente, se cargará una ronda nueva con 12 botones nuevos. Cuando
-				todo del vocabulario se haya combinado para la categoría seleccionada el
-				juego acabará.
+				vez para crear un par. Cuando hayas emparejado correctamente los 12
+				botones, se cargará una ronda nueva con 12 botones nuevos. Cuando hayas
+				emparejado todo el vocabulario de la categoría seleccionada, el juego
+				acabará.
 			</P>
 		</div>
 	);
@@ -59,7 +59,7 @@ export default function Instructions() {
 	return (
 		<AppBody>
 			<PageTitle>
-				<LenguaSpan en="Instructions" es="Las Instrucciones" />
+				<LenguaSpan en="Instructions" es="Instrucciones" />
 			</PageTitle>
 			<div className="text-center">
 				<LenguaToggle />

@@ -42,18 +42,18 @@ it('Has the Spanish menu items', () => {
 	);
 	const duoMatch = screen
 		.getAllByRole('listitem')
-		.find((li) => li.textContent.toLowerCase() === 'combinar los dúos');
+		.find((li) => li.textContent.toLowerCase() === 'emparejar en columnas');
 	expect(duoMatch).toBeInTheDocument();
 	const gridMatch = screen
 		.getAllByRole('listitem')
-		.find((li) => li.textContent.toLowerCase() === 'combinar en la cuadrícula');
+		.find((li) => li.textContent.toLowerCase() === 'emparejar en la cuadrícula');
 	expect(gridMatch).toBeInTheDocument();
 	const instructions = screen
 		.getAllByRole('listitem')
-		.find((li) => li.textContent.toLowerCase() === 'las instrucciones');
+		.find((li) => li.textContent.toLowerCase() === 'instrucciones');
 	expect(instructions).toBeInTheDocument();
 	const about = screen
 		.getAllByRole('listitem')
-		.find((li) => li.textContent.toLowerCase() === 'sobre este sitio');
+		.find((li) => li.textContent.toLowerCase() === 'acerca de');
 	expect(about).toBeInTheDocument();
 });
