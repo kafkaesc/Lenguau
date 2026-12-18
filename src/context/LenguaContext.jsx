@@ -18,10 +18,9 @@ export function LenguaProvider({ children }) {
 	const [lengua, setLengua] = useState(languageCode || 'en');
 
 	function toggleLengua() {
-		setLengua((val) => {
-			setUserLanguage(val === 'en' ? 'es' : 'en');
-			return val === 'en' ? 'es' : 'en';
-		});
+		const next = lengua === 'en' ? 'es' : 'en';
+		setLengua(next);
+		setUserLanguage(next);
 	}
 
 	return (
