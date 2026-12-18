@@ -102,6 +102,7 @@ export function useTcMatchRunner(categoryTitle, roundSize) {
 	useEffect(() => {
 		if (
 			vocabBox &&
+			!gameState.finished &&
 			columns.l.length > 0 &&
 			gameState.cleared === columns.l.length
 		) {
