@@ -29,32 +29,32 @@ export default function About() {
 				<P className="text-center">
 					<LenguaSpan
 						en="Built by Jared Hettinger"
-						es="Construido por Jared Hettinger"
+						es="Creado por Jared Hettinger"
 					/>
 				</P>
 				<div className="text-center">
 					<SocialLinks />
 				</div>
 				<H2>
-					<LenguaSpan en="The Name" es="El Nombre" />
+					<LenguaSpan en="The Name" es="El nombre" />
 				</H2>
 				<AboutTheName />
 				<H2 className="mb-0">
-					<LenguaSpan en="The Front End" es="El Frontend" />
+					<LenguaSpan en="The Front End" es="El frontend" />
 				</H2>
 				<div className="text-center">
 					<FrontendTechLinks />
 				</div>
 				<AboutTheFrontend />
 				<H2 className="mb-0">
-					<LenguaSpan en="The Back End" es="El Backend" />
+					<LenguaSpan en="The Back End" es="El backend" />
 				</H2>
 				<div className="text-center">
 					<BackendTechLinks />
 				</div>
 				<AboutTheBackend />
 				<H2 className="mb-0">
-					<LenguaSpan en="The Font" es="La Fuente" />
+					<LenguaSpan en="The Font" es="La fuente" />
 				</H2>
 				<div className="text-center">
 					<FontLinks />
