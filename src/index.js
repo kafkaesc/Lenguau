@@ -36,20 +36,12 @@ const router = createBrowserRouter([
 			{ path: '/TypeOut/:categoryTitle', element: <TypeOut /> },
 		],
 	},
-], {
-	future: {
-		v7_fetcherPersist: true,
-		v7_normalizeFormMethod: true,
-		v7_partialHydration: true,
-		v7_relativeSplatPath: true,
-		v7_skipActionErrorRevalidation: true,
-	},
-});
+]);
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
 	<React.StrictMode>
-		<RouterProvider router={router} future={{ v7_startTransition: true }} />
+		<RouterProvider router={router} />
 	</React.StrictMode>
 );
 
