@@ -20,7 +20,7 @@ export default function About() {
 	return (
 		<AppBody>
 			<PageTitle>
-				<LenguaSpan en="About" es="Sobre Este Sitio" />
+				<LenguaSpan en="About" es="Acerca de" />
 			</PageTitle>
 			<div className="text-center">
 				<LenguaToggle />

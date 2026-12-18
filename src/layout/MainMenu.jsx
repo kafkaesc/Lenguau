@@ -6,16 +6,16 @@ export default function MainMenu() {
 		<nav>
 			<ul>
 				<MenuButton to="/DuoMatch/Select-Category">
-					<LenguaSpan en="Duo Match" es="Combinar los dúos" />
+					<LenguaSpan en="Duo Match" es="Emparejar en columnas" />
 				</MenuButton>
 				<MenuButton to="/GridMatch/Select-Category">
-					<LenguaSpan en="Grid Match" es="Combinar en la cuadrícula" />
+					<LenguaSpan en="Grid Match" es="Emparejar en la cuadrícula" />
 				</MenuButton>
 				<MenuButton to="/Instructions">
-					<LenguaSpan en="Instructions" es="Las instrucciones" />
+					<LenguaSpan en="Instructions" es="Instrucciones" />
 				</MenuButton>
 				<MenuButton to="/About">
-					<LenguaSpan en="About" es="Sobre este sitio" />
+					<LenguaSpan en="About" es="Acerca de" />
 				</MenuButton>
 			</ul>
 		</nav>
