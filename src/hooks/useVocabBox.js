@@ -42,7 +42,7 @@ export function useVocabBox(categoryTitle, roundSize) {
 	 * @returns true if a round exists for the argument, otherwise false
 	 */
 	function hasRound(round) {
-		return !((round - 1) * __roundSize >= __vocabBox.length);
+		return (round - 1) * __roundSize < __vocabBox.length;
 	}
 
 	/**
@@ -62,7 +62,7 @@ export function useVocabBox(categoryTitle, roundSize) {
 			__setRoundSize(roundSize);
 
 			async function myFetch() {
-				await fetch(`${apiBase}vocab/${categoryTitle}`)
+				await fetch(`${apiBase}vocab/${encodeURIComponent(categoryTitle)}`)
 					.then((res) => res.json())
 					.then((data) => {
 						__setVocabBox(shuffle([...data.vocabList]));
