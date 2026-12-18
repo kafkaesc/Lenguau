@@ -54,7 +54,7 @@ export default function TcMatchTutorial() {
 				<PageTitle>
 					<LenguaSpan
 						en={'Duo Match Tutorial'}
-						es={'El Tutorial de Combinar los Dúos'}
+						es={'El tutorial de Emparejar en columnas'}
 					/>
 				</PageTitle>
 			</div>

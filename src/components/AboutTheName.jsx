@@ -10,7 +10,7 @@ const En = () => (
 
 const Es = () => (
 	<P className="text-center">
-		Lengua y guau se combinan convertirse ¡Len-guau!
+		Lengua y guau se combinan para convertirse en ¡Len-guau!
 	</P>
 );
 

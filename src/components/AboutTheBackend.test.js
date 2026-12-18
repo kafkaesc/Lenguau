@@ -9,7 +9,7 @@ it('Has the expected links in English', () => {
 	render(
 		<LenguaProvider>
 			<AboutTheBackend />
-		</LenguaProvider>
+		</LenguaProvider>,
 	);
 	const expressLink = screen.getByRole('link', { name: /express/i });
 	const githubLink = screen.getByRole('link', { name: /full/i });
@@ -21,7 +21,7 @@ it('Has the expected links in English', () => {
 	expect(githubLink).toHaveAttribute('target', '_blank');
 	expect(githubLink).toHaveAttribute(
 		'href',
-		'https://github.com/kafkaesc/Lenguau-API/'
+		'https://github.com/kafkaesc/Lenguau-API/',
 	);
 	expect(nodeLink).toBeInTheDocument();
 	expect(nodeLink).toHaveAttribute('target', '_blank');
@@ -34,10 +34,10 @@ it('Has the expected links in Spanish', () => {
 	render(
 		<LenguaProvider>
 			<AboutTheBackend />
-		</LenguaProvider>
+		</LenguaProvider>,
 	);
 	const expressLink = screen.getByRole('link', { name: /express/i });
-	const githubLink = screen.getByRole('link', { name: /codigo completo/i });
+	const githubLink = screen.getByRole('link', { name: /código completo/i });
 	const nodeLink = screen.getByRole('link', { name: /node/i });
 	expect(expressLink).toBeInTheDocument();
 	expect(expressLink).toHaveAttribute('target', '_blank');
@@ -46,7 +46,7 @@ it('Has the expected links in Spanish', () => {
 	expect(githubLink).toHaveAttribute('target', '_blank');
 	expect(githubLink).toHaveAttribute(
 		'href',
-		'https://github.com/kafkaesc/Lenguau-API/'
+		'https://github.com/kafkaesc/Lenguau-API/',
 	);
 	expect(nodeLink).toBeInTheDocument();
 	expect(nodeLink).toHaveAttribute('target', '_blank');

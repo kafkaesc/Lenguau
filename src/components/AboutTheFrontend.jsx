@@ -56,7 +56,7 @@ const Es = () => (
 			<A href="https://tailwindcss.com/" rel="noreferrer" target="_blank">
 				Tailwind
 			</A>{' '}
-			para los estilos del sitio. El codigo se prueba con{' '}
+			para los estilos del sitio. El código se prueba con{' '}
 			<A href="https://testing-library.com/" rel="noreferrer" target="_blank">
 				React Testing Library
 			</A>{' '}
@@ -73,7 +73,7 @@ const Es = () => (
 				rel="noreferrer"
 				target="_blank"
 			>
-				codigo completo para este proyecto
+				código completo para este proyecto
 			</A>{' '}
 			se puede ver en GitHub.
 		</P>

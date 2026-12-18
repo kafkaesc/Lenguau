@@ -29,5 +29,5 @@ it('Has the Spanish Page Header', () => {
 	);
 	const pageHeader = screen.getByRole('heading', { level: 1 });
 	expect(pageHeader).toBeInTheDocument();
-	expect(pageHeader).toHaveTextContent(/seleccionar una categoría/i);
+	expect(pageHeader).toHaveTextContent(/^elige una categoría$/i);
 });

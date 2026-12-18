@@ -53,7 +53,7 @@ it('Has the expected links in Spanish', () => {
 			<AboutTheFrontend />
 		</LenguaProvider>
 	);
-	const githubLink = screen.getByRole('link', { name: /codigo completo/i });
+	const githubLink = screen.getByRole('link', { name: /código completo/i });
 	const jestLink = screen.getByRole('link', { name: /jest/i });
 	const reactLink = screen.getByRole('link', { name: /react$/i });
 	const reactRouterLink = screen.getByRole('link', { name: /react router/i });

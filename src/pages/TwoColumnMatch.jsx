@@ -40,12 +40,12 @@ export default function TwoColumnMatch() {
 					/>
 				</PageTitle>
 				<P className="text-center">
-					<LenguaSpan en="Round" es="La Ronda" />: {gameState.round};{' '}
+					<LenguaSpan en="Round" es="La ronda" />: {gameState.round};{' '}
 					<LenguaSpan en="Correct" es="Correcto" />: {gameState.correct};{' '}
 					<LenguaSpan en="Wrong" es="Equivocado" />: {gameState.wrong};
 				</P>
 			</div>
-			{gameState && gameState.finished ? (
+			{gameState?.finished ? (
 				<>
 					<Confetti />
 					<P className="text-center text-7xl">

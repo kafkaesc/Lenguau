@@ -16,7 +16,7 @@ it('Has the expected links in English', () => {
 	const oflLink = screen.getByRole('link', { name: /sil open font license/i });
 	expect(lukaszLink).toBeInTheDocument();
 	expect(lukaszLink).toHaveAttribute('target', '_blank');
-	expect(lukaszLink).toHaveAttribute('href', 'http://www.lukaszdziedzic.eu');
+	expect(lukaszLink).toHaveAttribute('href', 'https://www.lukaszdziedzic.eu');
 	expect(googleFontsLink).toBeInTheDocument();
 	expect(googleFontsLink).toHaveAttribute('target', '_blank');
 	expect(googleFontsLink).toHaveAttribute('href', 'https://fonts.google.com');
@@ -38,7 +38,7 @@ it('Has the expected links in Spanish', () => {
 	const oflLink = screen.getByRole('link', { name: /sil open font license/i });
 	expect(lukaszLink).toBeInTheDocument();
 	expect(lukaszLink).toHaveAttribute('target', '_blank');
-	expect(lukaszLink).toHaveAttribute('href', 'http://www.lukaszdziedzic.eu');
+	expect(lukaszLink).toHaveAttribute('href', 'https://www.lukaszdziedzic.eu');
 	expect(googleFontsLink).toBeInTheDocument();
 	expect(googleFontsLink).toHaveAttribute('target', '_blank');
 	expect(googleFontsLink).toHaveAttribute('href', 'https://fonts.google.com');
